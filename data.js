@@ -61,6 +61,7 @@ const LOTTERY_CONFIG = {
 
 // ─── MEGA-SENA ────────────────────────────────────────────────
 const MEGA_SENA_RESULTS = [
+  { concurso: 3098, data: "13/12/2026", dezenas: [14, 16, 25, 33, 34, 35] },
   { concurso: 3097, data: "10/12/2026", dezenas: [8, 12, 33, 37, 39, 60] },
   { concurso: 3096, data: "08/12/2026", dezenas: [28, 30, 36, 44, 53, 59] },
   { concurso: 3095, data: "06/12/2026", dezenas: [33, 36, 44, 46, 47, 60] },
@@ -179,6 +180,8 @@ const MEGA_SENA_RESULTS = [
 
 // ─── LOTOFÁCIL ────────────────────────────────────────────────
 const LOTOFACIL_RESULTS = [
+  { concurso: 3853, data: "13/12/2026", dezenas: [1, 2, 4, 5, 7, 9, 11, 14, 16, 17, 18, 20, 21, 23, 24] },
+  { concurso: 3852, data: "11/12/2026", dezenas: [5, 6, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 22, 23] },
   { concurso: 3851, data: "10/12/2026", dezenas: [1, 5, 8, 10, 11, 13, 14, 16, 18, 19, 20, 21, 22, 23, 24] },
   { concurso: 3850, data: "09/12/2026", dezenas: [1, 4, 5, 7, 8, 9, 12, 13, 14, 15, 16, 17, 19, 20, 24] },
   { concurso: 3849, data: "08/12/2026", dezenas: [1, 2, 5, 8, 10, 11, 12, 14, 15, 16, 18, 19, 20, 21, 23] },
@@ -334,6 +337,8 @@ const LOTOFACIL_RESULTS = [
 
 // ─── QUINA ───────────────────────────────────────────────────
 const QUINA_RESULTS = [
+  { concurso: 7185, data: "13/12/2026", dezenas: [13, 18, 66, 76, 78] },
+  { concurso: 7184, data: "11/12/2026", dezenas: [3, 27, 36, 42, 79] },
   { concurso: 7183, data: "10/12/2026", dezenas: [24, 35, 40, 50, 71] },
   { concurso: 7182, data: "09/12/2026", dezenas: [2, 6, 16, 18, 29] },
   { concurso: 7181, data: "08/12/2026", dezenas: [19, 49, 61, 63, 76] },
@@ -490,6 +495,8 @@ const QUINA_RESULTS = [
 
 // ─── DIA DE SORTE ──────────────────────────────────────────────
 const DIA_DE_SORTE_RESULTS = [
+  { concurso: 1371, data: "13/12/2026", dezenas: [1, 4, 5, 6, 10, 13, 24] },
+  { concurso: 1370, data: "11/12/2026", dezenas: [1, 4, 6, 7, 14, 16, 30] },
   { concurso: 1369, data: "10/12/2026", dezenas: [4, 5, 6, 10, 11, 18, 23] },
   { concurso: 1368, data: "09/12/2026", dezenas: [2, 4, 17, 27, 29, 30, 31] },
   { concurso: 1367, data: "08/12/2026", dezenas: [1, 4, 12, 16, 17, 19, 26] },
