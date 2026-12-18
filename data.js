@@ -181,6 +181,7 @@ const MEGA_SENA_RESULTS = [
 
 // ─── LOTOFÁCIL ────────────────────────────────────────────────
 const LOTOFACIL_RESULTS = [
+  { concurso: 3857, data: "17/12/2026", dezenas: [1, 2, 4, 5, 6, 8, 9, 12, 14, 15, 17, 18, 19, 22, 25] },
   { concurso: 3856, data: "16/12/2026", dezenas: [1, 2, 3, 4, 5, 7, 8, 10, 11, 15, 19, 20, 22, 24, 25] },
   { concurso: 3855, data: "15/12/2026", dezenas: [2, 5, 8, 10, 12, 14, 15, 16, 18, 19, 20, 21, 22, 23, 25] },
   { concurso: 3854, data: "14/12/2026", dezenas: [1, 3, 4, 6, 8, 10, 13, 14, 18, 19, 21, 22, 23, 24, 25] },
@@ -341,6 +342,7 @@ const LOTOFACIL_RESULTS = [
 
 // ─── QUINA ───────────────────────────────────────────────────
 const QUINA_RESULTS = [
+  { concurso: 7189, data: "17/12/2026", dezenas: [21, 33, 38, 64, 75] },
   { concurso: 7188, data: "16/12/2026", dezenas: [1, 2, 14, 27, 50] },
   { concurso: 7187, data: "15/12/2026", dezenas: [15, 19, 44, 52, 53] },
   { concurso: 7186, data: "14/12/2026", dezenas: [22, 23, 39, 41, 72] },
@@ -502,6 +504,7 @@ const QUINA_RESULTS = [
 
 // ─── DIA DE SORTE ──────────────────────────────────────────────
 const DIA_DE_SORTE_RESULTS = [
+  { concurso: 1375, data: "17/12/2026", dezenas: [4, 7, 23, 24, 26, 29, 31] },
   { concurso: 1374, data: "16/12/2026", dezenas: [6, 7, 15, 18, 25, 28, 29] },
   { concurso: 1373, data: "15/12/2026", dezenas: [3, 4, 5, 7, 19, 20, 24] },
   { concurso: 1372, data: "14/12/2026", dezenas: [9, 11, 15, 16, 23, 25, 29] },
