@@ -61,6 +61,7 @@ const LOTTERY_CONFIG = {
 
 // ─── MEGA-SENA ────────────────────────────────────────────────
 const MEGA_SENA_RESULTS = [
+  { concurso: 3100, data: "01/01/2027", dezenas: [5, 15, 35, 49, 54, 59] },
   { concurso: 3099, data: "15/12/2026", dezenas: [28, 30, 33, 43, 51, 57] },
   { concurso: 3098, data: "13/12/2026", dezenas: [14, 16, 25, 33, 34, 35] },
   { concurso: 3097, data: "10/12/2026", dezenas: [8, 12, 33, 37, 39, 60] },
